@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+    --color-primary: #8B5CF6;
+    --color-secondary: #A78BFA;
+    --color-background: #F4F6FB;
+    --color-surface: #FFFFFF;
+    --color-text: #1F2937;
+    --color-muted: #6B7280;
+    --color-success: #10B981;
+    --color-warning: #F59E0B;
+    --color-danger: #EF4444;
+}
+
+@layer base {
+    body {
+        font-family: var(--font-sans);
+        background-color: var(--color-background);
+        color: var(--color-text);
+    }
+
+    .card-surface {
+        background-color: var(--color-surface);
+    }
+
+    .text-primary {
+        color: var(--color-primary);
+    }
+
+    .bg-primary {
+        background-color: var(--color-primary);
+    }
+
+    .text-muted {
+        color: var(--color-muted);
+    }
+}
+
+@layer utilities {
+    .shadow-soft {
+        box-shadow: 0 20px 60px rgba(15, 23, 42, 0.08);
+    }
+
+    .rounded-3xl {
+        border-radius: 2rem;
+    }
+
+    .rounded-4xl {
+        border-radius: 2.5rem;
+    }
+
+    .circle-btn {
+        width: 120px;   /* adjust size as needed */
+        height: 120px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.2rem; /* makes text bigger */
+    }
+}

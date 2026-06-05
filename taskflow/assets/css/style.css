@@ -1,0 +1,149 @@
+:root {
+    --bg: #F4F6FB;
+    --card: #FFFFFF;
+    --text: #1F2937;
+    --muted: #6B7280;
+    --purple: #8B5CF6;
+    --purple-soft: #A78BFA;
+    --success: #10B981;
+    --warning: #F59E0B;
+    --danger: #EF4444;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+.app-bg {
+    background-color: var(--bg);
+}
+
+.app-navbar {
+    z-index: 1030;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(18px);
+}
+
+.app-sidebar {
+    min-height: calc(100vh - 96px);
+}
+
+.app-content {
+    margin-top: 80px;
+}
+
+.feature-hero,
+.stat-card,
+.recent-task,
+.app-sidebar .card,
+.calendar-grid .bg-light {
+    border: none;
+}
+
+.btn-purple,
+.text-purple,
+.badge.bg-purple,
+.badge.text-purple,
+.badge.bg-purple.bg-opacity-15 {
+    color: var(--purple) !important;
+}
+
+.btn-purple {
+    background-color: var(--purple);
+    border-color: var(--purple);
+    color: #fff;
+}
+
+.btn-purple:hover {
+    background-color: #7c3aed;
+    border-color: #7c3aed;
+}
+
+.rounded-4 {
+    border-radius: 28px !important;
+}
+
+input.form-control,
+select.form-select,
+textarea.form-control {
+    border-radius: 18px;
+    border: 1px solid rgba(31, 41, 55, 0.12);
+    background-color: #fff;
+}
+
+input.form-control:focus,
+select.form-select:focus,
+textarea.form-control:focus {
+    box-shadow: 0 0 0 0.2rem rgba(139, 92, 246, 0.18);
+    border-color: rgba(139, 92, 246, 0.5);
+}
+
+.card {
+    border-radius: 28px;
+}
+
+.app-footer {
+    background-color: #fff;
+    border-top: 1px solid rgba(31, 41, 55, 0.08);
+}
+
+.avatar,
+.avatar-sm,
+.avatar-lg {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 18px;
+}
+
+.avatar {
+    width: 44px;
+    height: 44px;
+}
+
+.avatar-sm {
+    width: 52px;
+    height: 52px;
+}
+
+.avatar-lg {
+    width: 70px;
+    height: 70px;
+}
+
+.task-card {
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.task-card:hover {
+    transform: translateY(-2px);
+}
+
+.btn-outline-secondary:hover,
+.btn-outline-primary:hover,
+.btn-outline-danger:hover {
+    transform: translateY(-1px);
+}
+
+.task-card .card:hover {
+    box-shadow: 0 24px 50px rgba(31, 41, 55, 0.08);
+}
+
+@media (max-width: 991.98px) {
+    .app-sidebar {
+        min-height: auto;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .app-content {
+        margin-top: 96px;
+    }
+}
